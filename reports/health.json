@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-28T08:56:31.567187+00:00",
+  "generated_at": "2026-11-29T08:49:02.297607+00:00",
   "country": "ID",
   "source": "https://github.com/iptv-org/api",
   "channels_with_streams": 131,
   "candidate_streams": 207,
   "declared_hd_streams_720p_plus": 132,
-  "http_reachable_streams": 124,
+  "http_reachable_streams": 123,
   "health_counts": {
-    "unreachable": 53,
-    "offline": 30,
-    "online": 124
+    "unreachable": 55,
+    "offline": 29,
+    "online": 123
   },
   "hls_validation_counts": {
-    "not_checked": 83,
-    "not_hls": 3,
-    "segment_ok": 114,
-    "failed": 7
+    "not_checked": 84,
+    "segment_ok": 111,
+    "failed": 9,
+    "not_hls": 3
   },
-  "hls_segment_verified_streams": 114,
+  "hls_segment_verified_streams": 111,
   "notes": [
     "HLS validation checks a manifest and one sample media segment; it is not a continuous playback or bitrate test.",
     "Quality is based on source metadata/title, not measured bitrate or decoded resolution.",
@@ -94,8 +94,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch107.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "unreachable",
+      "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
     },
     {
       "channel": "BeritaSatu",
@@ -136,8 +136,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch112.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 200; content type unknown"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "BN Channel",
@@ -236,8 +236,8 @@
       "quality": null,
       "url": "https://lingkartv.my.id/hls/lingkartv.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Metro TV",
@@ -748,8 +748,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "ANTV",
@@ -1122,8 +1122,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "JTV",
@@ -1162,8 +1162,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch118.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 200; content type unknown"
     },
     {
       "channel": "Madu TV",
@@ -1330,8 +1330,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "PKTV",
@@ -1427,7 +1427,7 @@
       "url": "https://rplus.inisemar.my.id/rcti.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; content type unknown"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "RCTV",
@@ -1438,8 +1438,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "unreachable",
+      "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "channel": "Riau TV",
@@ -1951,7 +1951,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2003,7 +2003,7 @@
         "Not 24/7"
       ],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2013,7 +2013,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2087,7 +2087,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2137,7 +2137,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2187,7 +2187,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI World",

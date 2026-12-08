@@ -1,23 +1,24 @@
 {
-  "generated_at": "2026-12-07T09:52:39.416708+00:00",
+  "generated_at": "2026-12-08T11:53:38.658624+00:00",
   "country": "ID",
   "source": "https://github.com/iptv-org/api",
   "channels_with_streams": 130,
   "candidate_streams": 202,
   "declared_hd_streams_720p_plus": 127,
-  "http_reachable_streams": 122,
+  "http_reachable_streams": 125,
   "health_counts": {
-    "unreachable": 56,
-    "offline": 24,
-    "online": 122
+    "unreachable": 44,
+    "online": 125,
+    "offline": 32,
+    "unplayable": 1
   },
   "hls_validation_counts": {
-    "not_checked": 80,
-    "not_hls": 3,
-    "segment_ok": 109,
-    "failed": 10
+    "not_checked": 77,
+    "segment_ok": 112,
+    "failed": 9,
+    "not_hls": 4
   },
-  "hls_segment_verified_streams": 109,
+  "hls_segment_verified_streams": 112,
   "notes": [
     "HLS validation checks a manifest and one sample media segment; it is not a continuous playback or bitrate test.",
     "Quality is based on source metadata/title, not measured bitrate or decoded resolution.",
@@ -42,8 +43,8 @@
       "quality": null,
       "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 503"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "My Kidz",
@@ -74,8 +75,8 @@
       "quality": "1080p",
       "url": "http://202.150.172.59/VTVHD/index.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "VTV",
@@ -84,8 +85,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch107.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "BeritaSatu",
@@ -116,8 +117,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch112.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 200; content type unknown"
+      "status": "unreachable",
+      "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
     },
     {
       "channel": "BN Channel",
@@ -170,8 +171,8 @@
       "quality": null,
       "url": "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Huma Betang TV",
@@ -246,8 +247,8 @@
       "quality": null,
       "url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Salira TV",
@@ -466,8 +467,8 @@
       "quality": "1080p",
       "url": "http://202.150.172.59/TVRISport/index.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "status": "offline",
+      "detail": "HTTP 403"
     },
     {
       "channel": "TVRI Sport",
@@ -552,8 +553,8 @@
       "quality": "720p",
       "url": "https://tv.aliman.id/aliman/live.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "unplayable",
+      "detail": "Server returned HTML, not media"
     },
     {
       "channel": "Ashiil TV",
@@ -768,8 +769,8 @@
       "quality": "720p",
       "url": "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Bandung TV",
@@ -952,8 +953,8 @@
       "quality": "1080p",
       "url": "http://202.150.172.59/GTVHD/index.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "status": "offline",
+      "detail": "HTTP 403"
     },
     {
       "channel": "GTV",
@@ -963,7 +964,7 @@
       "url": "https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "GTV",
@@ -982,8 +983,8 @@
       "quality": "1080p",
       "url": "http://202.150.172.59/Indosiar/index.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "status": "offline",
+      "detail": "HTTP 403"
     },
     {
       "channel": "Jak TV",
@@ -1060,8 +1061,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "JTV",
@@ -1132,8 +1133,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch118.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Madu TV",
@@ -1154,8 +1155,8 @@
       "quality": "1080p",
       "url": "http://202.150.172.59/MagnaChannel/index.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Magna Channel",
@@ -1344,8 +1345,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "RBTV Jogja",
@@ -1356,8 +1357,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "offline",
-      "detail": "HTTP 502"
+      "status": "unreachable",
+      "detail": "The read operation timed out"
     },
     {
       "channel": "RCTI",
@@ -1366,8 +1367,8 @@
       "quality": "1080p",
       "url": "http://202.150.172.59/RCTIHD/index.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "status": "offline",
+      "detail": "HTTP 403"
     },
     {
       "channel": "RCTI",
@@ -1464,8 +1465,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Sangaji TV",
@@ -1484,8 +1485,8 @@
       "quality": null,
       "url": "http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "status": "offline",
+      "detail": "HTTP 403"
     },
     {
       "channel": "SCTV",
@@ -1519,7 +1520,7 @@
       "url": "http://116.254.112.74/hls/cakralive.m3u8",
       "labels": [],
       "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "detail": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "channel": "Simpang5 TV",
@@ -1542,8 +1543,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "SMTV",
@@ -1732,8 +1733,8 @@
       "quality": "720p",
       "url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TV 9 Nusantara",
@@ -1808,8 +1809,8 @@
       "quality": "1080p",
       "url": "http://202.150.172.59/TVRI/index.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1849,7 +1850,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1931,7 +1932,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1963,7 +1964,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2077,7 +2078,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2137,7 +2138,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI World",

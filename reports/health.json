@@ -1,24 +1,23 @@
 {
-  "generated_at": "2026-12-17T07:20:17.094746+00:00",
+  "generated_at": "2026-12-18T06:38:44.556940+00:00",
   "country": "ID",
   "source": "https://github.com/iptv-org/api",
   "channels_with_streams": 130,
   "candidate_streams": 202,
   "declared_hd_streams_720p_plus": 127,
-  "http_reachable_streams": 117,
+  "http_reachable_streams": 121,
   "health_counts": {
-    "unreachable": 55,
-    "online": 117,
-    "offline": 29,
-    "unplayable": 1
+    "unreachable": 54,
+    "online": 121,
+    "offline": 27
   },
   "hls_validation_counts": {
-    "not_checked": 85,
-    "segment_ok": 103,
-    "failed": 12,
+    "not_checked": 81,
+    "segment_ok": 106,
+    "failed": 13,
     "not_hls": 2
   },
-  "hls_segment_verified_streams": 103,
+  "hls_segment_verified_streams": 106,
   "notes": [
     "HLS validation checks a manifest and one sample media segment; it is not a continuous playback or bitrate test.",
     "Quality is based on source metadata/title, not measured bitrate or decoded resolution.",
@@ -300,7 +299,7 @@
       "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
       "labels": [],
       "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "detail": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
     },
     {
       "channel": "Galaxy Premium",
@@ -553,8 +552,8 @@
       "quality": "720p",
       "url": "https://tv.aliman.id/aliman/live.m3u8",
       "labels": [],
-      "status": "unplayable",
-      "detail": "Server returned HTML, not media"
+      "status": "online",
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Ashiil TV",
@@ -719,8 +718,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "unreachable",
-      "detail": "<urlopen error [Errno -2] Name or service not known>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "ANTV",
@@ -749,8 +748,8 @@
       "quality": "720p",
       "url": "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Atambua TV",
@@ -943,8 +942,8 @@
       "quality": "1080p",
       "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "GTV",
@@ -1093,8 +1092,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "JTV",
@@ -1123,8 +1122,8 @@
       "quality": null,
       "url": "https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "KTV",
@@ -1223,8 +1222,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Moji",
@@ -1659,8 +1658,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Surau TV",
@@ -2058,7 +2057,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",

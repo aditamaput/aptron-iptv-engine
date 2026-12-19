@@ -109,6 +109,8 @@ https://cianjur.staratv.id/hls/0/stream.m3u8
 https://parahyangan.staratv.id/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="StaraTV.id" tvg-name="Stara TV" group-title="Indonesia | Umum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",Stara TV (720p)
 https://stream.staratv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="SultraTV.id" tvg-name="Sultra TV" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/cmpbNJz.png",Sultra TV (720p)
+http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="SurauTV.id" tvg-name="Surau TV" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/CKoxcWL.png",Surau TV (720p)
 https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
 #EXTINF:-1 tvg-id="TATV.id" tvg-name="TATV" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/1f0EC7t.png",TATV (720p)

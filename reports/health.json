@@ -1,24 +1,23 @@
 {
-  "generated_at": "2026-12-21T07:18:00.851244+00:00",
+  "generated_at": "2026-12-22T07:35:13.529134+00:00",
   "country": "ID",
   "source": "https://github.com/iptv-org/api",
   "channels_with_streams": 130,
   "candidate_streams": 202,
   "declared_hd_streams_720p_plus": 127,
-  "http_reachable_streams": 117,
+  "http_reachable_streams": 119,
   "health_counts": {
-    "unreachable": 54,
-    "offline": 30,
-    "online": 117,
-    "unplayable": 1
+    "unreachable": 56,
+    "offline": 27,
+    "online": 119
   },
   "hls_validation_counts": {
-    "not_checked": 85,
-    "segment_ok": 102,
-    "failed": 13,
+    "not_checked": 83,
+    "segment_ok": 107,
+    "failed": 10,
     "not_hls": 2
   },
-  "hls_segment_verified_streams": 102,
+  "hls_segment_verified_streams": 107,
   "notes": [
     "HLS validation checks a manifest and one sample media segment; it is not a continuous playback or bitrate test.",
     "Quality is based on source metadata/title, not measured bitrate or decoded resolution.",
@@ -85,8 +84,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch107.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "unreachable",
+      "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
     },
     {
       "channel": "BeritaSatu",
@@ -118,7 +117,7 @@
       "url": "https://flv.intechmedia.net/live/ch112.m3u8",
       "labels": [],
       "status": "offline",
-      "detail": "HTTP 404"
+      "detail": "HTTP 502"
     },
     {
       "channel": "BN Channel",
@@ -300,7 +299,7 @@
       "url": "https://rinjanitv.cloud/hls/tvkabel.m3u8",
       "labels": [],
       "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "detail": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
     },
     {
       "channel": "Galaxy Premium",
@@ -553,8 +552,8 @@
       "quality": "720p",
       "url": "https://tv.aliman.id/aliman/live.m3u8",
       "labels": [],
-      "status": "unplayable",
-      "detail": "Server returned HTML, not media"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Ashiil TV",
@@ -719,8 +718,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "unreachable",
+      "detail": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "channel": "ANTV",
@@ -837,8 +836,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "BRTV",
@@ -933,8 +932,8 @@
       "quality": "720p",
       "url": "https://live.efarinatv.com/hls/bgtaufikganteng.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Garuda TV",
@@ -1061,8 +1060,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "JTV",
@@ -1333,8 +1332,8 @@
       "quality": "480p",
       "url": "https://www.streaming.radartv.co.id/hls/test.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "unreachable",
+      "detail": "<urlopen error timed out>"
     },
     {
       "channel": "Radar Tasikmalaya TV",
@@ -1388,7 +1387,7 @@
       "url": "https://rplus.inisemar.my.id/rcti.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; content type unknown"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "RCTV",
@@ -1399,8 +1398,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "unreachable",
-      "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Riau TV",
@@ -1882,7 +1881,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1932,7 +1931,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1964,7 +1963,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",

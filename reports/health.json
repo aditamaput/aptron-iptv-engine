@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:35:13.529134+00:00",
+  "generated_at": "2026-12-23T07:17:43.392367+00:00",
   "country": "ID",
   "source": "https://github.com/iptv-org/api",
   "channels_with_streams": 130,
@@ -8,8 +8,8 @@
   "http_reachable_streams": 119,
   "health_counts": {
     "unreachable": 56,
-    "offline": 27,
-    "online": 119
+    "online": 119,
+    "offline": 27
   },
   "hls_validation_counts": {
     "not_checked": 83,
@@ -42,8 +42,8 @@
       "quality": null,
       "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 503"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "My Kidz",
@@ -84,8 +84,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch107.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "BeritaSatu",
@@ -116,8 +116,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch112.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 502"
+      "status": "unreachable",
+      "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
     },
     {
       "channel": "BN Channel",
@@ -552,8 +552,8 @@
       "quality": "720p",
       "url": "https://tv.aliman.id/aliman/live.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Ashiil TV",
@@ -900,8 +900,8 @@
       "quality": "720p",
       "url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "dTVi",
@@ -1464,8 +1464,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Sangaji TV",
@@ -1849,7 +1849,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1931,7 +1931,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1963,7 +1963,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2057,7 +2057,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2067,7 +2067,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2127,7 +2127,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",

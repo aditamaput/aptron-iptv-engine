@@ -309,8 +309,6 @@ https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
 https://v2.siar.us/tatv/live.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TegarTVLampung.id" tvg-name="Tegar TV Lampung" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/0Vp3f2J.png",Tegar TV Lampung (480p)
 http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8
-#EXTINF:-1 tvg-id="TegarTVLampung.id" tvg-name="Tegar TV Lampung" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/0Vp3f2J.png",Tegar TV Lampung (480p)
-https://5bf7b725107e5.streamlock.net/tegartv/tegartv/playlist.m3u8
 #EXTINF:-1 tvg-id="TransTV.id" tvg-name="Trans TV" group-title="Indonesia | Umum" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/62/Trans_TV_2013.svg/960px-Trans_TV_2013.svg.png",Trans TV (720p)
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Trans7.id" tvg-name="Trans7" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/fAbGImS.png",Trans7 (720p)

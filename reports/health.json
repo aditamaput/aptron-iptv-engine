@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-23T07:17:43.392367+00:00",
+  "generated_at": "2026-12-24T07:28:28.234146+00:00",
   "country": "ID",
   "source": "https://github.com/iptv-org/api",
   "channels_with_streams": 130,
-  "candidate_streams": 202,
+  "candidate_streams": 201,
   "declared_hd_streams_720p_plus": 127,
   "http_reachable_streams": 119,
   "health_counts": {
-    "unreachable": 56,
-    "online": 119,
-    "offline": 27
+    "unreachable": 57,
+    "offline": 25,
+    "online": 119
   },
   "hls_validation_counts": {
-    "not_checked": 83,
-    "segment_ok": 107,
-    "failed": 10,
+    "not_checked": 82,
+    "segment_ok": 105,
+    "failed": 12,
     "not_hls": 2
   },
-  "hls_segment_verified_streams": 107,
+  "hls_segment_verified_streams": 105,
   "notes": [
     "HLS validation checks a manifest and one sample media segment; it is not a continuous playback or bitrate test.",
     "Quality is based on source metadata/title, not measured bitrate or decoded resolution.",
@@ -42,8 +42,8 @@
       "quality": null,
       "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 503"
     },
     {
       "channel": "My Kidz",
@@ -84,8 +84,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch107.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "unreachable",
+      "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
     },
     {
       "channel": "BeritaSatu",
@@ -597,7 +597,7 @@
       "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/x-mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl; charset=utf-8"
     },
     {
       "channel": "Dhamma TV",
@@ -718,8 +718,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "unreachable",
-      "detail": "<urlopen error [Errno -2] Name or service not known>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "ANTV",
@@ -900,8 +900,8 @@
       "quality": "720p",
       "url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "dTVi",
@@ -1132,8 +1132,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch118.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "unreachable",
+      "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "channel": "Madu TV",
@@ -1452,8 +1452,8 @@
       "quality": "720p",
       "url": "https://live.salamtelevisi.com/hls/0/stream.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 206; application/x-mpegurl"
+      "status": "offline",
+      "detail": "HTTP 530"
     },
     {
       "channel": "Sampit TV",
@@ -1706,16 +1706,6 @@
       "detail": "HTTP 404"
     },
     {
-      "channel": "Tegar TV Lampung",
-      "channel_id": "TegarTVLampung.id",
-      "title": "Tegar TV Lampung",
-      "quality": "480p",
-      "url": "https://5bf7b725107e5.streamlock.net/tegartv/tegartv/playlist.m3u8",
-      "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
-    },
-    {
       "channel": "Trans TV",
       "channel_id": "TransTV.id",
       "title": "Trans TV HD",
@@ -1891,7 +1881,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1901,7 +1891,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1931,7 +1921,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2057,7 +2047,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2067,7 +2057,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2127,7 +2117,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",

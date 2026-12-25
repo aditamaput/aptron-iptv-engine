@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:28:28.234146+00:00",
+  "generated_at": "2026-12-25T07:42:08.597575+00:00",
   "country": "ID",
   "source": "https://github.com/iptv-org/api",
   "channels_with_streams": 130,
@@ -7,17 +7,18 @@
   "declared_hd_streams_720p_plus": 127,
   "http_reachable_streams": 119,
   "health_counts": {
-    "unreachable": 57,
-    "offline": 25,
-    "online": 119
+    "unreachable": 51,
+    "offline": 30,
+    "online": 119,
+    "unplayable": 1
   },
   "hls_validation_counts": {
     "not_checked": 82,
-    "segment_ok": 105,
-    "failed": 12,
-    "not_hls": 2
+    "segment_ok": 95,
+    "failed": 20,
+    "not_hls": 4
   },
-  "hls_segment_verified_streams": 105,
+  "hls_segment_verified_streams": 95,
   "notes": [
     "HLS validation checks a manifest and one sample media segment; it is not a continuous playback or bitrate test.",
     "Quality is based on source metadata/title, not measured bitrate or decoded resolution.",
@@ -84,8 +85,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch107.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "BeritaSatu",
@@ -170,8 +171,8 @@
       "quality": null,
       "url": "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Huma Betang TV",
@@ -246,8 +247,8 @@
       "quality": null,
       "url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Salira TV",
@@ -552,8 +553,8 @@
       "quality": "720p",
       "url": "https://tv.aliman.id/aliman/live.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "status": "unplayable",
+      "detail": "Server returned HTML, not media"
     },
     {
       "channel": "Ashiil TV",
@@ -630,8 +631,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "I Am Channel",
@@ -748,8 +749,8 @@
       "quality": "720p",
       "url": "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Atambua TV",
@@ -910,8 +911,8 @@
       "quality": null,
       "url": "https://e.siar.us/live/dtvi.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Duta TV",
@@ -1132,8 +1133,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch118.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Madu TV",
@@ -1452,8 +1453,8 @@
       "quality": "720p",
       "url": "https://live.salamtelevisi.com/hls/0/stream.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 530"
+      "status": "online",
+      "detail": "HTTP 206; application/x-mpegurl"
     },
     {
       "channel": "Sampit TV",
@@ -1519,7 +1520,7 @@
       "url": "http://116.254.112.74/hls/cakralive.m3u8",
       "labels": [],
       "status": "unreachable",
-      "detail": "<urlopen error timed out>"
+      "detail": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "channel": "Simpang5 TV",
@@ -1712,8 +1713,8 @@
       "quality": "720p",
       "url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "Trans7",
@@ -1722,8 +1723,8 @@
       "quality": "720p",
       "url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
       "labels": [],
-      "status": "unreachable",
-      "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TV 9 Nusantara",
@@ -1809,7 +1810,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1881,7 +1882,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1891,7 +1892,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -1910,8 +1911,8 @@
       "quality": "720p",
       "url": "https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 502"
     },
     {
       "channel": "TVRI",
@@ -1921,7 +1922,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 200; application/vnd.apple.mpegurl"
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2097,7 +2098,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",
@@ -2117,7 +2118,7 @@
       "url": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8",
       "labels": [],
       "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "detail": "HTTP 200; application/vnd.apple.mpegurl"
     },
     {
       "channel": "TVRI",

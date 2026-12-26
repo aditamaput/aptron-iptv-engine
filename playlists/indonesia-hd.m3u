@@ -41,6 +41,8 @@ https://stream.convergen.co/mbg_stream/smil:mbStream.smil/playlist.m3u8
 http://103.18.181.69:1935/golive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRParlemen.id" tvg-name="TVR Parlemen" group-title="Indonesia | Pemerintahan" tvg-logo="https://i.imgur.com/2XYpmHL.png",TVR Parlemen (720p)
 https://ssv1.dpr.go.id/golive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="AhsanTV.id" tvg-name="Ahsan TV" group-title="Indonesia | Religi" tvg-logo="https://i.imgur.com/dZdUbYd.png",Ahsan TV (720p)
+https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlWafaTarim.id" tvg-name="Al Wafa Tarim" group-title="Indonesia | Religi" tvg-logo="https://i.ibb.co/3yfMjmf/logo-3.png",Al Wafa Tarim (720p)
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AlBahjahTV.id" tvg-name="Al-Bahjah TV" group-title="Indonesia | Religi" tvg-logo="https://i.imgur.com/52dlDZk.png",Al-Bahjah TV (1080p)

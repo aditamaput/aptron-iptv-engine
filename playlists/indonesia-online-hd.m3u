@@ -25,8 +25,6 @@ https://ammedia.siar.us/ammedia/live/playlist.m3u8
 http://202.150.161.117:8000/play/AlBahjahTV
 #EXTINF:-1 tvg-id="AlImanTV.id" tvg-name="Al-Iman TV" group-title="Indonesia | Religi" tvg-logo="https://i.imgur.com/Qj1EFf1.png",Al-Iman TV (720p)
 https://tv.aliman.id/aliman/live.m3u8
-#EXTINF:-1 tvg-id="FajarTV.id" tvg-name="Fajar TV" group-title="Indonesia | Religi" tvg-logo="https://i.imgur.com/mkuXxRK.png",Fajar TV (720p)
-http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="MadaniTV.id" tvg-name="Madani TV" group-title="Indonesia | Religi" tvg-logo="https://i.imgur.com/8aonQ0v.png",Madani TV (720p)
 https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MQTV.id" tvg-name="MQTV" group-title="Indonesia | Religi" tvg-logo="https://i.imgur.com/d8dQo6E.png",MQTV (720p)
@@ -59,6 +57,8 @@ http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
 https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
 #EXTINF:-1 tvg-id="JTV.id" tvg-name="JTV" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/mIDWIQk.png",JTV (1080p)
 http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="KawanuaTV.id" tvg-name="Kawanua TV" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/xFaoLIX.png",Kawanua TV (720p)
+http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="MaduTV.id" tvg-name="Madu TV" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/cKpgbgW.png",Madu TV (1080p)
 https://re1.siar.us/madutv/hd720/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnaChannel.id" tvg-name="Magna Channel" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/tfJo0SO.png",Magna Channel (1080p)
@@ -71,12 +71,12 @@ https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
 http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="PujaTVAceh.id" tvg-name="Puja TV Aceh" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/0TqABCL.png",Puja TV Aceh (1080p)
 https://pujatv.siar.us/live/pujatv.m3u8
-#EXTINF:-1 tvg-id="RadarTasikmalayaTV.id" tvg-name="Radar Tasikmalaya TV" group-title="Indonesia | Umum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Logo_Radar_Tasikmalaya_TV.png",Radar Tasikmalaya TV (720p)
-https://v2.siar.us/radartasikmalaya/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RCTI.id" tvg-name="RCTI" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/iLFx8ia.png",RCTI (RCTI HD)
 https://rplus.inisemar.my.id/rcti.m3u8
 #EXTINF:-1 tvg-id="RCTV.id" tvg-name="RCTV" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/CyIlt0y.png",RCTV (720p)
 https://v10.siar.us/rctv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="RiauTV.id" tvg-name="Riau TV" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/1g8FtJi.png",Riau TV (1080p)
+http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="RodjaTV.id" tvg-name="Rodja TV" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/XwCeHlC.png",Rodja TV (720p)
 https://rodjatv.com/rodjatv/live.m3u8
 #EXTINF:-1 tvg-id="SalamTV.id" tvg-name="Salam TV" group-title="Indonesia | Umum" tvg-logo="https://i.imgur.com/00Ifzgo.png",Salam TV (720p)

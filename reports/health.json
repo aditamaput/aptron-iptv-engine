@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-31T07:58:47.880075+00:00",
+  "generated_at": "2027-01-01T08:24:25.923669+00:00",
   "country": "ID",
   "source": "https://github.com/iptv-org/api",
   "channels_with_streams": 130,
   "candidate_streams": 200,
   "declared_hd_streams_720p_plus": 128,
-  "http_reachable_streams": 114,
+  "http_reachable_streams": 113,
   "health_counts": {
     "unplayable": 3,
     "offline": 33,
-    "unreachable": 50,
-    "online": 114
+    "unreachable": 51,
+    "online": 113
   },
   "hls_validation_counts": {
-    "not_checked": 86,
-    "segment_ok": 102,
-    "failed": 10,
+    "not_checked": 87,
+    "segment_ok": 100,
+    "failed": 11,
     "not_hls": 2
   },
-  "hls_segment_verified_streams": 102,
+  "hls_segment_verified_streams": 100,
   "notes": [
     "HLS validation checks a manifest and one sample media segment; it is not a continuous playback or bitrate test.",
     "Quality is based on source metadata/title, not measured bitrate or decoded resolution.",
@@ -86,7 +86,7 @@
       "url": "https://flv.intechmedia.net/live/ch107.m3u8",
       "labels": [],
       "status": "offline",
-      "detail": "HTTP 404"
+      "detail": "HTTP 502"
     },
     {
       "channel": "BeritaSatu",
@@ -117,8 +117,8 @@
       "quality": "720p",
       "url": "https://flv.intechmedia.net/live/ch112.m3u8",
       "labels": [],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "unreachable",
+      "detail": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
     },
     {
       "channel": "BTV",
@@ -587,8 +587,8 @@
       "quality": null,
       "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl; charset=utf-8"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Dhamma TV",
@@ -837,8 +837,8 @@
       "quality": "720p",
       "url": "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8",
       "labels": [],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Bungo TV",
@@ -1083,8 +1083,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "JTV",
@@ -1124,7 +1124,7 @@
       "url": "https://flv.intechmedia.net/live/ch118.m3u8",
       "labels": [],
       "status": "offline",
-      "detail": "HTTP 404"
+      "detail": "HTTP 502"
     },
     {
       "channel": "Madu TV",
@@ -1335,8 +1335,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "RBTV Jogja",
@@ -1499,8 +1499,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Semarang TV",
@@ -1533,8 +1533,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "offline",
-      "detail": "HTTP 404"
+      "status": "online",
+      "detail": "HTTP 206; application/vnd.apple.mpegurl"
     },
     {
       "channel": "SMTV",
@@ -1649,8 +1649,8 @@
       "labels": [
         "Not 24/7"
       ],
-      "status": "online",
-      "detail": "HTTP 206; application/vnd.apple.mpegurl"
+      "status": "offline",
+      "detail": "HTTP 404"
     },
     {
       "channel": "Surau TV",
